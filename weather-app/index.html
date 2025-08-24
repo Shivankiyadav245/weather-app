@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="app">
+      <h1>Weather App</h1>
+      <p class="sub">Enter Your city or click "Use GPS"</p>
+
+      <div class="row">
+        <div class="search">
+          <input id="city" type="text" placeholder="जैसे: Bhopal, Delhi, Mumbai" />
+          <button class="btn" id="searchBtn">Search</button>
+        </div>
+        <button class="btn secondary" id="geoBtn">Use GPS</button>
+        <label class="toggle"><input type="checkbox" id="unitToggle" /> See °F </label>
+      </div>
+
+      <div id="status" class="muted" style="margin-top:8px;"></div>
+      <div id="error" class="err"></div>
+      <div id="loader" class="loader" style="display:none"><span></span></div>
+
+      <div id="result" class="card" style="display:none">
+        <div class="current">
+          <div>
+            <div class="city" id="cityLabel">—</div>
+            <div class="muted" id="desc">—</div>
+          </div>
+          <div class="big" id="temp">—</div>
+          <div class="muted" id="meta">—</div>
+        </div>
+      </div>
+
+      <div id="hourlyWrap" class="card" style="display:none">
+        <div style="margin-bottom:8px;font-weight:700">अगले 12 घंटे</div>
+        <div id="hourly" class="scrollx"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
